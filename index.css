@@ -10,6 +10,16 @@ body {
     font-size: larger;
 }
 
+#titl {
+    background-color: burlywood;
+    font-size: xx-large;
+    text-align: center;
+    text-decoration: underline;
+    margin-left: 20%;
+    margin-right: 20%;
+    border-radius: 10px;
+    padding: 20px;
+}
 #fle {
     display: flex;
     gap: 30px;
