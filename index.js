@@ -1,5 +1,12 @@
 let items = [
     {
+        name: "Little Guy",
+        image: "images/littleguy.png",
+        desc: "description placeholder",
+        x: 63,
+        y: 8
+    },
+    {
         name: "McHenry Graffiti",
         image: "images/mchenry-graffiti.png",
         desc: "Graffiti on a silent study desk in McHenry library.",
@@ -26,7 +33,29 @@ let items = [
         desc: "Flyer found in a Porter dorm hallway.",
         x: 25,
         y: 45
+    },
+    {
+        name: "CD Collection",
+        image: "images/cd-collection.png",
+        desc: "CD Collection at Eloise Pickard Smith Gallery",
+        x: 82,
+        y: 36
+    },
+    {
+        name: "Sad Spongebob",
+        image: "images/sad-spongebob.png",
+        desc: "Sad Spongebob sticker found on a pole at East Field",
+        x: 80,
+        y: 45
+    },
+    {
+        name: "Subroza Flyer",
+        image: "images/subrozaflyer.png",
+        desc: "Flyer found at the Quarry Ampitheather",
+        x: 65,
+        y: 25
     }
+
 ];
 
 function updPage(name, desc, img) {
@@ -78,6 +107,14 @@ $("#right").click(function () {
     if (count < items.length - 1) {
         showItem(count + 1);
     }
+});
+
+// Helper for finding coordinates: click anywhere on the map and check the browser console
+$("#map-img").click(function (e) {
+    let rect = this.getBoundingClientRect();
+    let x = (((e.clientX - rect.left) / rect.width) * 100).toFixed(1);
+    let y = (((e.clientY - rect.top) / rect.height) * 100).toFixed(1);
+    console.log(`Map coordinates -> x: ${x}, y: ${y}`);
 });
 
 
