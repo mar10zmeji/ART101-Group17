@@ -9,19 +9,19 @@ let items = [
     {
         name: "Doll",
         image: "images/doll.png",
-        desc: "Doll found in the woods behind College 9",
+        desc: "Woods behind Colleges 9 and 10.",
         x: 65,
         y: 7
     },
     {
-        name: "Do You Know Your Name?",
+        name: "Sticker",
         image: "images/doyouknowyourname.png",
-        desc: "Poster found in the Humanities building",
+        desc: "Bathroom next to Humanities Lecture Hall.",
         x: 75,
         y: 31
     },
     {
-        name: "McHenry Graffiti",
+        name: "Graffiti",
         image: "images/mchenry-graffiti.png",
         desc: "Silent study desk in McHenry library.",
         x: 55,
@@ -49,9 +49,9 @@ let items = [
         y: 45
     },
     {
-        name: "First day back",
+        name: "Flyer",
         image: "images/firstdayback.png",
-        desc: "Catalyst flyer found on the ground in the Porter quad",
+        desc: "Ground in the Porter quad.",
         x: 27,
         y: 47
     },
@@ -65,7 +65,7 @@ let items = [
     {
         name: "Stickers",
         image: "images/sad-spongebob.png",
-        desc: "Mystery Spot and sad Spongebob on pole at East Field.",
+        desc: "Pole near East Field.",
         x: 80,
         y: 45
     },
@@ -77,16 +77,16 @@ let items = [
         y: 25
     },
     {
-        name: "B206",
+        name: "Graffiti",
         image: "images/b206.png",
-        desc: "Sticker outside room B206 at Earth and Marine Sciences",
+        desc: "Room B206 at Earth and Marine Sciences.",
         x: 52,
         y: 30
     },
     {
-        name: "Catalyst Flyer",
+        name: "Flyer",
         image: "images/catalystflyer.png",
-        desc: "Flyer found for the Catalyst at the Bookstore bus stop.",
+        desc: "Bookstore, Cowell & Stevenson bus stop.",
         x: 72,
         y: 33
     }
@@ -110,7 +110,7 @@ function showItem(index) {
     $(`.point[data-index="${count}"]`).addClass("active");
 }
 
-// Create a clickable point on the map for each item using its x/y coordinates
+
 items.forEach(function (item, index) {
     let $point = $("<button>", {
         class: "point",
