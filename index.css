@@ -132,9 +132,13 @@ button {
 }
 
 #credit {
-    align-content: center;
-    height: 600px;
-    width: 800px;
-    background-color: rgb(250, 235, 215);
+    margin-left: 35%;
+    margin-right: 35%;
+    border-radius: 10px;
+    text-align: center;
+    height: 200px;
+    width: 400px;
+    background-color: rgba(250, 235, 215, 0.8);
     background-blend-mode: overlay;
+
 }
