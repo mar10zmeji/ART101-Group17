@@ -7,7 +7,21 @@ let items = [
         y: 8
     },
     {
-        name: "Graffiti",
+        name: "Doll",
+        image: "images/doll.png",
+        desc: "Doll found in the woods behind College 9",
+        x: 65,
+        y: 7
+    },
+    {
+        name: "Do You Know Your Name?",
+        image: "images/doyouknowyourname.png",
+        desc: "Poster found in the Humanities building",
+        x: 75,
+        y: 31
+    },
+    {
+        name: "McHenry Graffiti",
         image: "images/mchenry-graffiti.png",
         desc: "Silent study desk in McHenry library.",
         x: 55,
@@ -35,6 +49,13 @@ let items = [
         y: 45
     },
     {
+        name: "First day back",
+        image: "images/firstdayback.png",
+        desc: "Catalyst flyer found on the ground in the Porter quad",
+        x: 27,
+        y: 47
+    },
+    {
         name: "CD Collection",
         image: "images/cd-collection.png",
         desc: "KZSC exhibit in Eloise Pickard Smith Gallery, Stevenson College.",
@@ -54,6 +75,20 @@ let items = [
         desc: "Bookstore / Quarry Ampitheather Portapotty.",
         x: 65,
         y: 25
+    },
+    {
+        name: "B206",
+        image: "images/b206.png",
+        desc: "Sticker outside room B206 at Earth and Marine Sciences",
+        x: 52,
+        y: 30
+    },
+    {
+        name: "Catalyst Flyer",
+        image: "images/catalystflyer.png",
+        desc: "Flyer found for the Catalyst at the Bookstore bus stop.",
+        x: 72,
+        y: 33
     }
 
 ];
