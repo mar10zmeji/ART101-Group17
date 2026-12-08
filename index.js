@@ -1,57 +1,57 @@
 let items = [
     {
-        name: "Little Guy",
+        name: "Graffiti",
         image: "images/littleguy.png",
-        desc: "description placeholder",
+        desc: "Underneath a building near the woods behind Colleges 9 and 10.",
         x: 63,
         y: 8
     },
     {
-        name: "McHenry Graffiti",
+        name: "Graffiti",
         image: "images/mchenry-graffiti.png",
-        desc: "Graffiti on a silent study desk in McHenry library.",
+        desc: "Silent study desk in McHenry library.",
         x: 55,
         y: 45
     },
     {
-        name: "McHenry Sticker",
+        name: "Sticker",
         image: "images/mchenry-sticker.png",
-        desc: "Sticker on a bench outside of McHenry library.",
+        desc: "Bench outside of McHenry library.",
         x: 55,
         y: 40
     },
     {
-        name: "Merrill Magazine",
+        name: "Magazine",
         image: "images/merril-magazine.png",
-        desc: "Magazine found in the LALs department at Merril.",
+        desc: "Latin American and Latino Studies (LALS) academic department, Merrill College.",
         x: 80,
         y: 23
     },
     {
-        name: "Porter Flyer",
+        name: "Flyer",
         image: "images/porter-flyer.png",
-        desc: "Flyer found in a Porter dorm hallway.",
+        desc: "Porter B, third floor hallway.",
         x: 25,
         y: 45
     },
     {
         name: "CD Collection",
         image: "images/cd-collection.png",
-        desc: "CD Collection at Eloise Pickard Smith Gallery",
+        desc: "KZSC exhibit in Eloise Pickard Smith Gallery, Stevenson College.",
         x: 82,
         y: 36
     },
     {
-        name: "Sad Spongebob",
+        name: "Stickers",
         image: "images/sad-spongebob.png",
-        desc: "Sad Spongebob sticker found on a pole at East Field",
+        desc: "Mystery Spot and sad Spongebob on pole at East Field.",
         x: 80,
         y: 45
     },
     {
-        name: "Subroza Flyer",
-        image: "images/subrozaflyer.png",
-        desc: "Flyer found at the Quarry Ampitheather",
+        name: "Subrosa Flyer",
+        image: "images/subrosaflyer.png",
+        desc: "Bookstore / Quarry Ampitheather Portapotty.",
         x: 65,
         y: 25
     }
@@ -94,7 +94,7 @@ items.forEach(function (item, index) {
     $("#map-wrapper").append($point);
 });
 
-// Show the first artifact on page load
+
 showItem(0);
 
 $("#left").click(function () {
@@ -109,7 +109,7 @@ $("#right").click(function () {
     }
 });
 
-// Helper for finding coordinates: click anywhere on the map and check the browser console
+
 $("#map-img").click(function (e) {
     let rect = this.getBoundingClientRect();
     let x = (((e.clientX - rect.left) / rect.width) * 100).toFixed(1);
