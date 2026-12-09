@@ -94,29 +94,40 @@ let items = [
 ];
 
 function updPage(name, desc, img) {
+ const $targets = $("#name, #desc, #thumb");
+    $targets.removeClass("item-enter");
+
     $("#desc").text(desc);
     $("#name").text(name);
     $("#thumb").attr("src", img);
+    $targets.addClass("item-enter");
 }
 
 let count = 0;
 
 function showItem(index) {
-    count = index;
-    let thC = items[count];
-    updPage(thC.name, thC.desc, thC.image);
+    count = (index + items.length) % items.length;
+    const thC = items[count];
+    const entryNumber = String(count + 1).padStart(2, "0");
+    const entryTotal = String(items.length).padStart(2, "0");
+    
+    updPage(
+        `${entryNumber} / ${entryTotal} — ${thC.name}`,
+    thC.desc,
+    thC.image
+);
 
     $(".point").removeClass("active");
     $(`.point[data-index="${count}"]`).addClass("active");
 }
 
-
 items.forEach(function (item, index) {
     let $point = $("<button>", {
+        type: "button",
         class: "point",
         "data-index": index,
         title: item.name,
-        "aria-label": item.name
+        "aria-label": `${item.name} — ${item.desc}`
     }).css({
         left: item.x + "%",
         top: item.y + "%"
@@ -145,18 +156,39 @@ $("#right").click(function () {
 });
 
 
-$("#map-img").click(function (e) {
-    let rect = this.getBoundingClientRect();
-    let x = (((e.clientX - rect.left) / rect.width) * 100).toFixed(1);
-    let y = (((e.clientY - rect.top) / rect.height) * 100).toFixed(1);
+$("#credits-btn").on("click", function () {
+    const isOpen = $("#credits-panel").toggleClass("is-open").hasClass("is-open");
+    $(this).attr("aria-expanded", isOpen);
+});
+
+
+$(document).on("keydown", function (e) {
+    if (e.key === "ArrowRight") {
+        e.preventDefault();
+        showItem(count + 1);
+    } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        showItem(count - 1);
+    } else if (e.key === "Escape") {
+        $("#credits-panel").removeClass("is-open");
+        $("#credits-btn").attr("aria-expanded", "false");
+        showItem(0);
+    }
+});
+
+$("#map-img").on("click", function (e) {
+    const rect = this.getBoundingClientRect();
+    const x = (((e.clientX - rect.left) / rect.width) * 100).toFixed(1);
+    const y = (((e.clientY - rect.top) / rect.height) * 100).toFixed(1);
     console.log(`Map coordinates -> x: ${x}, y: ${y}`);
 });
 
 
-$("#title").click(function () {
-    $(this).fadeOut(1500);
-    setTimeout(function () {
-        $(this).toggleClass("invis");
-    }, 1500)
+$("#title").on("click", function () {
+    const $title = $(this);
+    isTitleDismissed = true;
+    $title.addClass("is-leaving").fadeOut(600, function () {
+        $title.addClass("invis");
+    });
+});
 
-})

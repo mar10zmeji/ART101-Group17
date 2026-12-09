@@ -9,38 +9,85 @@
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script> 
     <script src="index.js" defer></script>
 
-    <title>UCSC Artifact Museum</title>
+    <title>UCSC Found Art Archive</title>
 </head>
 
 <body>
+
     <img src="images/titlepage.png" id="title">
-    <p id="titl"><b> The UCSC Artifact Museum</b></p>
+
+    <div id="decoration">
+    <img src="images/bugsflowers.gif">
+    <img src="images/bugsflowers.gif">
+    </div>
+
+    <header id="top-bar">
+        <h1 id="titl">Art is All Around You!</h1>
+
+        <button id="credits-btn" type="button"
+            aria-controls="credits-panel">
+            Credits
+        </button>
+    </header>
+
     <div id="fle">
+
         <div id="map">
             <div id="map-wrapper">
                 <img src="images/protoMap.png" id="map-img">
             </div>
-        </div>
+       
+
+        <p id="map-hint">
+            ✿ Select a marker to explore campus ✿
+        </p>
+    </div>
+
         <div id="obje">
             <img src="images/PlcH.png" id="thumb">
             <p id="desc">description</p>
+
             <div id="buttons">
-                <button id="left">Prev.</button>
-                <p id="name">artifact name</p>
-                <button id="right">Next</button>
+              <img src="images/left.png"
+             id="left"
+             class="arrow"
+             alt="Previous item"
+             role="button"
+             tabindex="0">
+
+             <p id="name">artifact name</p>
+
+             <img src="images/right.png"
+             id="right"
+             class="arrow"
+             alt="Next item"
+             role="button"
+             tabindex="0">
+
             </div>
         </div>
 
     </div>
-    <br>
-    <div id="credit">
-        <p><b>Credits (WIP)  </b> </p>
-        <ul> 
-            <li> Mar: did stuff </li>
-            <li> Penelope: did stuff </li>
-            <li> Santana: did stuff </li>
-            <li> Jay: did stuff </li>
+
+     <section id="credits-panel">
+        <h2>Credits</h2>
+
+        <ul>
+            <li>Mar: coder, background artist/modeler </li>
+            <li>Penelope: artist, image collector </li>
+            <li>Santana: artist: title page </li>
+            <li>Jay: coder </li>
+            <li> <a href="https://drive.google.com/drive/folders/1ym6tn_fazSzu867BqBd5w50C0lJY-y0H?usp=sharing" target="_blank" rel="noopener noreferrer">
+            Project images (Google Drive) </a>
+        </li>
+        </ul>
+    </section>
+
+    <div id="footer">
+    <img src="images/bananaslug.png">
+    <img src="images/deer.png">
     </div>
+
 
 </body>
 
